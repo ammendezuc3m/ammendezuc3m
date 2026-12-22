@@ -15,8 +15,10 @@
 Live digital twin of a Unitree Go2 quadruped, combining 60 GHz CSI, camera and LiDAR observations with ROS 2 control and NVIDIA Isaac Sim.
 
 <a href="https://github.com/ammendezuc3m/unitree_go2_dt_isaacsim_clean">
-  <img src="https://raw.githubusercontent.com/ammendezuc3m/unitree_go2_dt_isaacsim_clean/main/docs/images/architecture_without_raspi.png" alt="Architecture of the Unitree Go2 digital twin and its physical sensing testbed" width="100%">
+  <img src="https://raw.githubusercontent.com/ammendezuc3m/unitree_go2_dt_isaacsim_clean/main/docs/images/architecture_without_raspi.png" alt="Network topology of the Go2 demo, showing the 60 GHz link and USB cameras" width="100%">
 </a>
+
+<sub>Network topology of the 60 GHz sensing and camera testbed (PC-local configuration).</sub>
 
 [Source code and documentation](https://github.com/ammendezuc3m/unitree_go2_dt_isaacsim_clean) · [Related preprint](https://doi.org/10.48550/arXiv.2611.27497)
 
@@ -42,7 +44,7 @@ Presented at IEEE ISAC 2026, Lisbon.
 **E2E Resource Configurator for Deterministic Networks (DetNet)**  
 Bachelor's thesis, UC3M · 2025. End-to-end path selection, resource reservation and service provisioning under latency and bandwidth constraints.
 
-Contributor to the DetNet team at IETF 123 Hackathon, Madrid. [Team presentation](https://datatracker.ietf.org/meeting/123/materials/slides-123-hackathon-sessd-detnet-team-slides-00).
+Contributor to the DetNet team at IETF 123 Hackathon, Madrid. [Team presentation](https://datatracker.ietf.org/meeting/123/materials/slides-123-hackathon-sessd-detnet-team-slides-00) · [Hackathon project description](https://github.com/ietf/wiki.ietf.org/blob/main/meeting/123/hackathon.md#deterministic-networking).
 
 ## Research interests & tools
 
